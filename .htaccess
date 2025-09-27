@@ -1,0 +1,77 @@
+# Enable URL rewriting
+RewriteEngine On
+
+# Prevent directory listing
+Options -Indexes
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Prevent access to sensitive files
+<FilesMatch "^(\.htaccess|\.env|config\.php|composer\.json|composer\.lock)$">
+    Require all denied
+</FilesMatch>
+
+# Protect the includes directory
+<Directory "includes">
+    Require all denied
+</Directory>
+
+# Protect the processes directory
+<Directory "processes">
+    Require all denied
+</Directory>
+
+# Protect the uploads directory from PHP execution
+<Directory "uploads">
+    php_flag engine off
+    RemoveHandler .php .phtml .php3 .php4 .php5 .php7 .phps .cgi .pl .asp .aspx .shtml .shtm .fcgi .fpl
+    <FilesMatch "\.ph(p[3457]?|t|tml)$">
+        Require all denied
+    </FilesMatch>
+</Directory>
+
+# URL rewriting rules
+# Remove .php extension from URLs
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [L]
+
+# Redirect to login if not authenticated (additional protection)
+# RewriteCond %{REQUEST_URI} !^/login\.php
+# RewriteCond %{REQUEST_URI} !^/assets/
+# RewriteCond %{REQUEST_URI} !^/adminlte/
+# RewriteCond %{REQUEST_FILENAME} !-f
+# RewriteCond %{HTTP_COOKIE} !PHPSESSID= [NC]
+# RewriteRule ^(.*)$ login.php [R=302,L]
+
+# Compress text files for better performance
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json
+</IfModule>
+
+# Set cache headers for static assets
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/jpg "access plus 1 month"
+    ExpiresByType image/jpeg "access plus 1 month"
+    ExpiresByType image/gif "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/pdf "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType application/x-javascript "access plus 1 month"
+    ExpiresByType application/x-shockwave-flash "access plus 1 month"
+    ExpiresByType image/x-icon "access plus 1 year"
+    ExpiresDefault "access plus 2 days"
+</IfModule>
+
+# Error pages
+ErrorDocument 403 /pages/errors/403.php
+ErrorDocument 404 /pages/errors/404.php
+ErrorDocument 500 /pages/errors/500.php

@@ -1,0 +1,41 @@
+[02-Sep-2025 22:34:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 2
+[02-Sep-2025 22:34:18 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'quigsvub_officengemba'@'localhost' (using password: YES) in /home/quigsvub/script.nafa.co.tz/includes/config.php:12
+Stack trace:
+#0 /home/quigsvub/script.nafa.co.tz/includes/config.php(12): mysqli->__construct()
+#1 /home/quigsvub/script.nafa.co.tz/login.php(12): require_once('/home/quigsvub/...')
+#2 {main}
+  thrown in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 12
+[02-Sep-2025 22:36:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 2
+[02-Sep-2025 22:36:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user '
+quigsvub_ngembamining'@'localhost' (using password: YES) in /home/quigsvub/script.nafa.co.tz/includes/config.php:14
+Stack trace:
+#0 /home/quigsvub/script.nafa.co.tz/includes/config.php(14): mysqli->__construct()
+#1 /home/quigsvub/script.nafa.co.tz/login.php(12): require_once('/home/quigsvub/...')
+#2 {main}
+  thrown in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 14
+[02-Sep-2025 22:36:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 2
+[02-Sep-2025 22:36:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user '
+quigsvub_ngembamining'@'localhost' (using password: YES) in /home/quigsvub/script.nafa.co.tz/includes/config.php:14
+Stack trace:
+#0 /home/quigsvub/script.nafa.co.tz/includes/config.php(14): mysqli->__construct()
+#1 /home/quigsvub/script.nafa.co.tz/login.php(12): require_once('/home/quigsvub/...')
+#2 {main}
+  thrown in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 14
+[02-Sep-2025 22:36:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 2
+[02-Sep-2025 22:36:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user '
+quigsvub_ngembamining'@'localhost' (using password: YES) in /home/quigsvub/script.nafa.co.tz/includes/config.php:14
+Stack trace:
+#0 /home/quigsvub/script.nafa.co.tz/includes/config.php(14): mysqli->__construct()
+#1 /home/quigsvub/script.nafa.co.tz/login.php(12): require_once('/home/quigsvub/...')
+#2 {main}
+  thrown in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 14
+[02-Sep-2025 22:40:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 2
+[02-Sep-2025 23:00:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 2
+[02-Sep-2025 23:05:59 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 2
+[05-Sep-2025 17:44:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 2
+[10-Sep-2025 22:37:31 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 2
+[12-Sep-2025 20:50:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 2
+[22-Sep-2025 19:07:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 2
+[24-Sep-2025 06:08:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 2
+[26-Sep-2025 23:43:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 2
+[27-Sep-2025 23:36:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/quigsvub/script.nafa.co.tz/includes/config.php on line 2
